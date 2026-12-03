@@ -7,7 +7,7 @@ ctk.set_default_color_theme("dark-blue")
 
 janela = ctk.CTk()
 janela.geometry("700x400")
-janela.title("Sistema de Login")
+janela.title("Entre com seu usuário e senha")
 
 icone = PhotoImage(file="simbol.png")
 janela.iconphoto(True, icone)
@@ -26,7 +26,7 @@ frame = ctk.CTkFrame(master=janela, width=350, height=396)
 frame.pack(side="right")
 
 # Título
-label = ctk.CTkLabel(master=frame, text="Sistema de Login", font=("Roboto", 20), text_color="white")
+label = ctk.CTkLabel(master=frame, text="Acesso Restrito!", font=("Roboto", 20), text_color="white")
 label.place(x=25, y=20)
 
 # --- CAMPO 1: USUÁRIO ---
